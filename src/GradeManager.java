@@ -30,5 +30,24 @@ public class GradeManager {// 1. Checks if the score is between 0 and 100
     }public static void main(String[] args) {
         executeGradeReport(85.5);  // Should print 'B'
         executeGradeReport(-5);    // Should print 'Invalid score'
+    }// Version 1: Two scores
+    public static double calculateClassAverage(double score1, double score2) {
+        return (score1 + score2) / 2;
+    }
+
+    // Version 2: Three scores
+    public static double calculateClassAverage(double score1, double score2, double score3) {
+        return (score1 + score2 + score3) / 3;
+    }
+
+    // Version 3: An array of scores (any amount)
+    public static double calculateClassAverage(double[] scores) {
+        double sum = 0;
+        // This "for-each" loop adds every number in the array together
+        for (double score : scores) {
+            sum += score;
+        }
+        // sum divided by the number of items in the array
+        return sum / scores.length;
     }
 }
