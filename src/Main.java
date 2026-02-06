@@ -1,13 +1,11 @@
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
-void main() {
-    //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
-    // to see how IntelliJ IDEA suggests fixing it.
-    IO.println(String.format("Hello and welcome!"));
+public static void main(String[] args) {
+    // Testing Version 1 (2 params)
+    System.out.println("Average of 2: " + GradeManager.calculateClassAverage(80, 90));
 
-    for (int i = 1; i <= 5; i++) {
-        //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
-        // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
-        IO.println("i = " + i);
-    }
+    // Testing Version 2 (3 params)
+    System.out.println("Average of 3: " + GradeManager.calculateClassAverage(70, 80, 90));
+
+    // Testing Version 3 (Array)
+    double[] myScores = {95, 88, 72, 91, 84};
+    System.out.println("Average of Array: " + GradeManager.calculateClassAverage(myScores));
 }
